@@ -10,6 +10,22 @@
       "url": "https://www.paho.org/es/noticias/25-11-2026-ops-pide-reforzar-vigilancia-ante-aumento-casos-mpox-americas"
     },
     {
+      "fecha": "2026-11-24",
+      "tipo": "Actualización",
+      "titulo": "Boletín Epidemiológico: primeras detecciones del linaje PJ.2.1 de SARS-CoV-2 en el país",
+      "resumen": "Se notificaron las primeras 3 detecciones del linaje PJ.2.1, en la provincia de Buenos Aires; no permiten confirmar transmisión comunitaria sostenida. Los virus respiratorios circulan con baja intensidad y el dengue suma 11 casos en la temporada, todos importados. Salud recomienda tener las vacunas al día.",
+      "fuente": "Ministerio de Salud de la Nación",
+      "url": "https://www.argentina.gob.ar/noticias/actualizacion-del-boletin-epidemiologico-nacional-de-la-semana-ndeg-45"
+    },
+    {
+      "fecha": "2026-11-24",
+      "tipo": "Alerta",
+      "titulo": "Influenza aviar A(H5N1): la OPS emite una alerta epidemiológica para las Américas",
+      "resumen": "En 2026 hubo menos brotes en aves y mamíferos, pero más casos humanos en trabajadores de tambos que en 2025. Argentina notificó 23 brotes en aves. No se demostró transmisión sostenida entre personas. La OPS insta a reforzar la vigilancia y recuerda consumir leche pasteurizada.",
+      "fuente": "Organización Panamericana de la Salud (OPS/OMS)",
+      "url": "https://www.paho.org/es/documentos/alerta-epidemiologica-influenza-aviar-ah5n1-region-americas-24-noviembre-2026"
+    },
+    {
       "fecha": "2026-11-18",
       "tipo": "Actualización",
       "titulo": "Resistencia a antibióticos: la OPS advierte un aumento en infecciones graves",
