@@ -1,6 +1,14 @@
 {
-  "actualizado": "2026-11-25",
+  "actualizado": "2026-11-30",
   "items": [
+    {
+      "fecha": "2026-11-25",
+      "tipo": "Alerta",
+      "titulo": "Mpox: la OPS pide reforzar la vigilancia ante el aumento de casos en las Américas",
+      "resumen": "Entre enero y noviembre de 2026, 13 países notificaron 3.269 casos confirmados y 4 muertes, con un aumento desde septiembre, sobre todo en Brasil, y más detecciones del clado Ib. La OPS recomienda consultar ante una erupción sin causa aparente y vacunar a los grupos de mayor riesgo.",
+      "fuente": "Organización Panamericana de la Salud (OPS/OMS)",
+      "url": "https://www.paho.org/es/noticias/25-11-2026-ops-pide-reforzar-vigilancia-ante-aumento-casos-mpox-americas"
+    },
     {
       "fecha": "2026-11-18",
       "tipo": "Actualización",
