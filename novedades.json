@@ -1,6 +1,22 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-07",
   "items": [
+    {
+      "fecha": "2026-12-04",
+      "tipo": "Alerta",
+      "titulo": "Dengue: recomendaciones para viajeros ante el aumento de casos en la región",
+      "resumen": "La región de las Américas suma 620.259 casos confirmados, con aumentos en la región Andina. En Argentina, los 13 casos de la temporada son importados. Salud recomienda usar repelente y ropa que cubra brazos y piernas y, ante fiebre durante o después del viaje, consultar sin automedicarse.",
+      "fuente": "Ministerio de Salud de la Nación",
+      "url": "https://www.argentina.gob.ar/noticias/recomendaciones-para-viajeros-ante-el-aumento-regional-de-casos-de-dengue"
+    },
+    {
+      "fecha": "2026-12-01",
+      "tipo": "Brote",
+      "titulo": "Sarampión: confirman un caso importado en Neuquén en una persona sin vacunar",
+      "resumen": "Es un adulto de 51 años sin vacunación previa que regresó de Cancún (México) vía Panamá y estuvo en Buenos Aires el 21 de noviembre antes de viajar a Neuquén. Se realizan seguimiento de contactos y acciones de bloqueo. Salud insta a revisar los carnets y completar los esquemas de vacunación.",
+      "fuente": "Ministerio de Salud de la Nación",
+      "url": "https://www.argentina.gob.ar/noticias/actualizacion-del-boletin-epidemiologico-nacional-de-la-semana-ndeg-46"
+    },
     {
       "fecha": "2026-11-25",
       "tipo": "Alerta",
