@@ -1,6 +1,22 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-14",
   "items": [
+    {
+      "fecha": "2026-12-11",
+      "tipo": "Alerta",
+      "titulo": "Fiebre amarilla: la OPS pide reforzar la vacunación ante su expansión a nuevas zonas",
+      "resumen": "Entre enero y mediados de noviembre de 2026 se notificaron 111 casos confirmados y 48 muertes en Bolivia, Brasil, Colombia, Ecuador, Perú y Venezuela; Colombia concentra 60 casos. La OPS recomienda coberturas de al menos 95% y vacunarse al menos diez días antes de viajar a zonas con indicación.",
+      "fuente": "Organización Panamericana de la Salud (OPS/OMS)",
+      "url": "https://www.paho.org/es/noticias/11-12-2026-ops-pide-reforzar-vacunacion-ante-expansion-fiebre-amarilla-hacia-nuevas-zonas"
+    },
+    {
+      "fecha": "2026-12-10",
+      "tipo": "Actualización",
+      "titulo": "Boletín Epidemiológico: baja circulación respiratoria y 17 casos de dengue importados",
+      "resumen": "En la semana 47 los virus respiratorios circularon con baja intensidad. La temporada de dengue suma 17 casos confirmados, todos con antecedente de viaje, sin transmisión autóctona sostenida. Salud recomienda mantener al día las vacunas contra influenza, neumococo, tos convulsa y VSR.",
+      "fuente": "Ministerio de Salud de la Nación",
+      "url": "https://www.argentina.gob.ar/noticias/actualizacion-del-boletin-epidemiologico-nacional-de-la-semana-ndeg-47"
+    },
     {
       "fecha": "2026-11-25",
       "tipo": "Alerta",
