@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-21",
   "items": [
+    {
+      "fecha": "2026-12-18",
+      "tipo": "Actualización",
+      "titulo": "Dengue: Salud suma vacunas para la próxima estrategia ante un posible efecto de El Niño",
+      "resumen": "La temporada suma 19 casos confirmados, todos con antecedente de viaje y 9 por DENV-3, sin transmisión local. Llegaron 96.780 dosis para iniciar la estrategia focalizada del próximo año, que podría ampliarse a otras provincias. Salud recuerda sostener la eliminación de criaderos.",
+      "fuente": "Ministerio de Salud de la Nación",
+      "url": "https://www.argentina.gob.ar/noticias/el-ministerio-de-salud-de-la-nacion-analizo-el-escenario-del-dengue-junto-representantes"
+    },
+    {
+      "fecha": "2026-12-15",
+      "tipo": "Vacunación",
+      "titulo": "Vacuna antigripal 2027: la campaña comenzará tres semanas antes",
+      "resumen": "En el último Consejo Federal de Salud del año se acordó repetir la estrategia antigripal de 2026 y adelantar tres semanas el inicio de la vacunación; la entrega a las jurisdicciones empezaría la segunda semana de febrero. También se acordó distribuir 21,3 millones de dosis del calendario.",
+      "fuente": "Ministerio de Salud de la Nación",
+      "url": "https://www.argentina.gob.ar/noticias/se-celebro-el-ultimo-encuentro-del-consejo-federal-de-salud-de-2026"
+    },
+    {
+      "fecha": "2026-12-14",
+      "tipo": "Brote",
+      "titulo": "Sarampión: confirman dos casos secundarios vinculados al caso importado de Neuquén",
+      "resumen": "Son una mujer de CABA que viajó en el vuelo Ezeiza-Neuquén del caso índice, con dos dosis de triple viral, y una enfermera de Neuquén que lo asistió, con una dosis. Se enviaron 5.000 dosis a Neuquén. Salud pide notificar de inmediato todo caso con fiebre y exantema.",
+      "fuente": "Ministerio de Salud de la Nación",
+      "url": "https://www.argentina.gob.ar/noticias/actualizacion-del-boletin-epidemiologico-nacional-de-la-semana-ndeg-48"
+    },
     {
       "fecha": "2026-12-11",
       "tipo": "Alerta",
@@ -72,30 +96,6 @@
       "resumen": "La comisión regional de verificación determinó que Bolivia, México y Estados Unidos perdieron el estatus de eliminación del sarampión. Al 13 de noviembre, la Región sumaba 58.213 casos confirmados y 82 muertes. La OPS insta a sostener coberturas de al menos 95% con dos dosis en cada comunidad.",
       "fuente": "Organización Panamericana de la Salud (OPS/OMS)",
       "url": "https://www.paho.org/es/noticias/17-11-2026-ops-insta-paises-intensificar-esfuerzos-para-detener-brotes-sarampion-avanzar"
-    },
-    {
-      "fecha": "2026-11-17",
-      "tipo": "Alerta",
-      "titulo": "Influenza y otros virus respiratorios: alerta de la OPS por el inicio de temporada",
-      "resumen": "La actividad de influenza aumenta en varios países de las Américas y el VSR circula en niveles altos en algunos países del hemisferio norte. La OPS recomienda reforzar la vigilancia, preparar los servicios de salud y acelerar la vacunación de grupos prioritarios antes del pico.",
-      "fuente": "Organización Panamericana de la Salud (OPS/OMS)",
-      "url": "https://www.paho.org/es/documentos/alerta-epidemiologica-influenza-estacional-otros-virus-respiratorios-inicio-temporada-0"
-    },
-    {
-      "fecha": "2026-11-11",
-      "tipo": "Brote",
-      "titulo": "Ébola por virus Bundibugyo: la OMS mantiene la emergencia de salud pública internacional",
-      "resumen": "El brote en la República Democrática del Congo suma casi 11.000 casos confirmados y más de 5.300 muertes en ocho provincias. Kenia registró nueve casos vinculados a un caso importado y Nigeria, un caso importado. La OMS pidió a los países levantar las restricciones generales de viaje.",
-      "fuente": "Organización Mundial de la Salud (OMS)",
-      "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo---11-november-2026"
-    },
-    {
-      "fecha": "2026-11-11",
-      "tipo": "Actualización",
-      "titulo": "Boletín Epidemiológico: bajan los virus respiratorios y no hay dengue autóctono",
-      "resumen": "En la semana 43 continuó el descenso de virus respiratorios, con más proporción de influenza B y de VSR en internados. No hubo casos nuevos de dengue: en la temporada hay 6 confirmados, todos importados. Salud recomienda tener al día las vacunas antigripal, neumococo, tos convulsa y VSR.",
-      "fuente": "Ministerio de Salud de la Nación",
-      "url": "https://www.argentina.gob.ar/noticias/actualizacion-del-boletin-epidemiologico-nacional-de-la-semana-ndeg-43"
     }
   ]
 }
